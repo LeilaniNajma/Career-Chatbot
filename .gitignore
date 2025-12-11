@@ -1,0 +1,25 @@
+# Data
+data/raw/
+data/clean/
+data/derived/
+
+# Figures
+assets/figures/
+
+# Notebooks checkpoints & large files
+.ipynb_checkpoints/
+*.ipynb
+
+# Models
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+
+# Streamlit cache
+.streamlit/
+
+# Virtual env
+venv/
+.env/
