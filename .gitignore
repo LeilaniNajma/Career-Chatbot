@@ -20,6 +20,21 @@ assets/figures/
 # Streamlit cache
 .streamlit/
 
-# Virtual env
+# Environment
+.env
 venv/
 .env/
+
+# Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data
+data/
+assets/figures/
+plots/*.pkl
+*.pkl
+
+# Streamlit
+.streamlit/
