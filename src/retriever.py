@@ -1,11 +1,3 @@
-"""
-retriever.py
-- Provide retrieve(query) that returns a dict:
-  {"jobs": [...], "skills": [...]}
-- If vectorstore exists (data/vectorstore/jobs_vectors.pkl) use it.
-- Else fallback to simple keyword search on df_jobs.
-"""
-
 import os
 import re
 import pickle

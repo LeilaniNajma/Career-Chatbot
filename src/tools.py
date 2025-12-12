@@ -179,7 +179,6 @@ def job_skill_matcher(skills: str, candidates: list = None, top_k=5):
 
             enriched.append(full)
 
-    # fallback keyword match (IMPROVED — exact token match, no substring)
     if not enriched and df_jobs is not None:
         qterms = [t.strip() for t in re.split(r"[,\s]+", str(skills).lower()) if t.strip()]
 
@@ -239,7 +238,7 @@ def job_trend_analyzer(user_skills="*", top_k=10):
 
 
 # -------------------------
-# 3) skill_gap_analyzer (USING JOB DATASET ONLY)
+# 3) skill_gap_analyzer 
 # -------------------------
 
 # Builtin fallback required sets (dipakai jika job tidak punya skills)
@@ -298,7 +297,7 @@ def get_skill_dict():
     return set(df_tmp["skill"].unique())
 
 # -------------------------
-# 3) skill_gap_analyzer — FINAL FIXED VERSION
+# 3) skill_gap_analyzer 
 # -------------------------
 def skill_gap_analyzer(target_career: str, user_skills: str):
     global df_skills, df_jobs  # akses dataset global
