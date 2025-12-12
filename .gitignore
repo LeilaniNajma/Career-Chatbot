@@ -1,21 +1,10 @@
-# Data
 data/raw/
-data/clean/
-data/derived/
 
-# Figures
-assets/figures/
+!data/clean/
+!data/derived/
 
-# Notebooks checkpoints & large files
-.ipynb_checkpoints/
-*.ipynb
-
-# Models
-*.pkl
-*.pickle
-*.joblib
-*.npy
-*.npz
+# Models 
+# *.pkl
 
 # Streamlit cache
 .streamlit/
@@ -25,16 +14,12 @@ assets/figures/
 venv/
 .env/
 
-# Cache
+# Python cache
 __pycache__/
 *.pyc
+
+# Checkpoints
 .ipynb_checkpoints/
 
-# Data
-data/
-assets/figures/
-plots/*.pkl
-*.pkl
-
-# Streamlit
-.streamlit/
+# Notebooks
+*.ipynb
