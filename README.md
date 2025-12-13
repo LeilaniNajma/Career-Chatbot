@@ -29,7 +29,7 @@ Project ini dikembangkan sebagai **Final Project Studi Independen Celerates**.
 ## Dataset & Vectorstore (PENTING)
 
 Dataset dan file vectorstore **tidak disimpan di GitHub** karena ukuran file besar 
-(>100MB) dan batasan GitHub.
+(>1GB) dan batasan GitHub.
 
 Semua file data disimpan di **Google Drive** dan perlu diunduh secara manual 
 sebelum menjalankan aplikasi.
